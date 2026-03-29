@@ -219,7 +219,7 @@ h1{
 }
 /* CARDS */
 .card1 {
-  width: 450px;
+  width: 350px;
   height: 450px;
   padding: 20px;
   border: 1px solid #0d1117;
@@ -243,6 +243,14 @@ h1{
     "Open Sans",
     "Helvetica Neue",
     sans-serif;
+  display: flex;
+  flex-wrap: wrap; /* important */
+  gap: 20px;
+  justify-content: center;
+  flex: 1 1 300px; /* responsive magic */
+    max-width: 350px;
+  min-width: 250px;
+  
 }
 
 .card1:hover {
@@ -256,6 +264,7 @@ h1{
   align-items: center;
   gap: 8px;
   margin-bottom: 15px;
+ 
 }
 
 .mac-header span {
@@ -263,6 +272,7 @@ h1{
   width: 12px;
   height: 12px;
   border-radius: 50%;
+ 
 }
 .mac-header .red {
   background-color: #ff5f57;
@@ -320,6 +330,42 @@ h1{
   overflow: auto;
   height: 250px;
   border: 1px solid #333;
+  display: flex;
+  flex-wrap: wrap; /* important */
+  gap: 20px;
+  justify-content: center;
+  flex: 1 1 300px; /* responsive magic */
+    max-width: 350px;
+  min-width: 250px;
+}
+/* Tablet */
+@media (max-width: 568px) {
+  .code-editor{
+    flex-direction: column;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .code-editor {
+    width: 100%;
+  }
+}
+/* DASHBOARD RESPONSIVE */
+
+
+/* Tablet */
+@media (max-width: 568px) {
+  .card1{
+    flex-direction: column;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .card1 {
+    width: 100%;
+  }
 }
 
 /* From Uiverse.io by SouravBandyopadhyay */ 
