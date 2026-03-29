@@ -160,3 +160,23 @@ window.onload = () => {
   initParticles();
   animateParticles();
 };
+
+document.querySelectorAll(".social-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    console.log("Opening:", btn.textContent);
+  });
+});
+ function handleResume() {
+    // Open resume
+    window.open("https://docs.google.com/document/d/1C0SB5HGxQ8KMDQVZJhHXsG6vpOhVt8Eo/edit?usp=sharing&ouid=105738738830813781563&rtpof=true&sd=true");
+
+    // Download resume
+    const link = document.createElement("a");
+    link.href = "https://docs.google.com/document/d/1C0SB5HGxQ8KMDQVZJhHXsG6vpOhVt8Eo/edit?usp=sharing&ouid=105738738830813781563&rtpof=true&sd=true";
+    link.download = "https://docs.google.com/document/d/1C0SB5HGxQ8KMDQVZJhHXsG6vpOhVt8Eo/edit?usp=sharing&ouid=105738738830813781563&rtpof=true&sd=true";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  }
+
+ 

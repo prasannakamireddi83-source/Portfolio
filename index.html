@@ -1,160 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<section class="hero" id="heroSection">
-  <div class="main" id="mainContent">
-    <h1 class="hero-title">Hi, I'm Prasanna 👋</h1>
-    <p class="hero-subtitle">Computer Science Student | Frontend Developer</p>
-    <button class="hero-btn" onclick="scrollToMain()">
-  Explore Portfolio
-</button>
-  </div>
-</section>
-         <canvas id="particles"></canvas>
+  <section class="hero" id="heroSection">
+    <div class="main" id="mainContent">
+      <h1 class="hero-title">Hi, I'm Prasanna 👋</h1>
+      <p class="hero-subtitle">Computer Science Student | Frontend Developer</p>
+      <button class="hero-btn" onclick="scrollToMain()">
+        Explore Portfolio
+      </button>
+    </div>
+  </section>
+  <canvas id="particles"></canvas>
 
   <!-- Toggle Button -->
-<button class="menu-btn" onclick="toggleSidebar()">☰</button>
+  <button class="menu-btn" onclick="toggleSidebar()">☰</button>
 
-<!-- Overlay -->
-<div class="overlay" onclick="toggleSidebar()"></div>
+  <!-- Overlay -->
+  <div class="overlay" onclick="toggleSidebar()"></div>
 
-<!-- Sidebar -->
-<div class="sidebar" id="sidebar">
-  <h2>Explore my files</h2>
-  <ul>
-    <li onclick="openTab(event,'dashboard')">📁 dashboard</li>
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <h2>Explore my files</h2>
+    <ul>
+      <li onclick="openTab(event,'dashboard')">📁 dashboard</li>
       <li onclick="openTab(event,'about')">📄 about.js</li>
       <li onclick="openTab(event,'skills')">⚡ skills.js</li>
       <li onclick="openTab(event,'certifications')">🏆 certificates.js</li>
       <li onclick="openTab(event,'contact')">📧 contact.js</li>
 
-  </ul>
-</div>
-<!-- MAIN CONTENT -->
+    </ul>
+  </div>
+  <!-- MAIN CONTENT -->
   <div class="main">
     <!-- Dashboard -->
 
     <div id="dashboard" class="tab active">
       <h1>DASHBOARD</h1>
 
-      <!-- From Uiverse.io by mymiamo --> 
-<div class="card1">
-  <div class="mac-header">
-    <span class="red"></span>
-    <span class="yellow"></span>
-    <span class="green"></span>
-  </div>
+      <!-- From Uiverse.io by mymiamo -->
+      <div class="card1">
+        <div class="mac-header">
+          <span class="red"></span>
+          <span class="yellow"></span>
+          <span class="green"></span>
+        </div>
         <span class="card1-title">👋Hello..! Welcome to My Portfolio</span>
-  <p class="card1-description">
-    A simple and responsive project showcasing my skills in web development.
-  </p>
-  <!-- ⌨️ Typing Animation -->
+        <p class="card1-description">
+          A simple and responsive project showcasing my skills in web development.
+        </p>
+        <!-- ⌨️ Typing Animation -->
         <div class="code-editor">
           <pre><code id="typing"></code></pre>
         </div>
       </div>
     </div>
-  <!-- About -->
+    <!-- About -->
     <div id="about" class="tab">
       <h1>ABOUT</h1>
- <div class="card2">
-      <p class="card2-title">About me</p>
-      <p class="small-desc">
-        My name is Vijaya Lakshmi Prasanna Kamireddi.And I am a Frontend developer with a strong interest in building modern and interactive websites. I work with technologies like HTML, CSS, JavaScript, ReactJS, Python, and Django to create clean, efficient, and user-friendly web applications.
-      </p>
-      <div class="go-corner">
-        <div class="go-arrow">→</div>
+      <div class="card2">
+        <p class="card2-title">About me</p>
+        <p class="small-desc">
+          My name is Vijaya Lakshmi Prasanna Kamireddi.And I am a Frontend developer with a strong interest in building
+          modern and interactive websites. I work with technologies like HTML, CSS, JavaScript, ReactJS, Python, and
+          Django to create clean, efficient, and user-friendly web applications.
+        </p>
+        <div class="go-corner">
+          <div class="go-arrow">→</div>
+        </div>
       </div>
-    </div>
-    </div>
-    
-<!--skills-->
-<div id="skills" class="tab">
- <h1>SKILLS</h1>
-<p>My technical skills used for developing web applications.</p>
-<section class="skills">
+      <div>
+        <button onclick="handleResume()">View & Download Resume</button>
 
-  <div class="skills-container">
+      </div>
 
-
-    <div class="skill-card">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-      <p>HTML</p>
     </div>
-
-    <div class="skill-card">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
-      <p>CSS</p>
-    </div>
-
-    <div class="skill-card">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
-      <p>JavaScript</p>
-    </div>
-
-    <div class="skill-card">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-      <p>ReactJS</p>
-    </div>
-
-    <div class="skill-card">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
-      <p>Python</p>
-    </div>
-
-    <div class="skill-card">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg">
-      <p>Django</p>
-    </div>
-    
   </div>
-  <div class="skills-section">
 
-<h1>Progress Bar</h1>
+  <!--skills-->
+  <div id="skills" class="tab">
+    <h1>SKILLS</h1>
+    <p>My technical skills used for developing web applications.</p>
+    <section class="skills">
 
-<div class="skill">
-<p>HTML</p>
-<div class="skill-bar">
-<div class="skill-level html">90%</div>
-</div>
-</div>
+      <div class="skills-container">
 
-<div class="skill">
-<p>CSS</p>
-<div class="skill-bar">
-<div class="skill-level css">85%</div>
-</div>
-</div>
 
-<div class="skill">
-<p>JavaScript</p>
-<div class="skill-bar">
-<div class="skill-level js">75%</div>
-</div>
-</div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+          <p>HTML</p>
+        </div>
 
-<div class="skill">
-<p>python</p>
-<div class="skill-bar">
-<div class="skill-level python">70%</div>
-</div>
-</div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+          <p>CSS</p>
+        </div>
 
-<div class="skill">
-<p>react</p>
-<div class="skill-bar">
-<div class="skill-level react">65%</div>
-</div>
-</div>
-</div>
-</div>
-<!--certifications-->
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+          <p>JavaScript</p>
+        </div>
+
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+          <p>ReactJS</p>
+        </div>
+
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+          <p>Python</p>
+        </div>
+
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg">
+          <p>Django</p>
+        </div>
+
+      </div>
+      <div class="skills-section">
+
+        <h1>Progress Bar</h1>
+
+        <div class="skill">
+          <p>HTML</p>
+          <div class="skill-bar">
+            <div class="skill-level html">90%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <p>CSS</p>
+          <div class="skill-bar">
+            <div class="skill-level css">85%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <p>JavaScript</p>
+          <div class="skill-bar">
+            <div class="skill-level js">75%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <p>python</p>
+          <div class="skill-bar">
+            <div class="skill-level python">70%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <p>react</p>
+          <div class="skill-bar">
+            <div class="skill-level react">65%</div>
+          </div>
+        </div>
+      </div>
+  </div>
+ <!--certifications-->
 <div id="certifications" class="tab">
   <h1>CERTIFICATIONS</h1>
 <div class="cert-container">
@@ -219,31 +229,46 @@
   </div>
 </div>
 </div>
-<!-- Contact -->
-    <div id="contact" class="tab">
-      <h1>CONTACT</h1>
 
-      <div class="card">
-        <form class="contact-form">
-          <input type="text" placeholder="Your Name" required>
-          <input type="email" placeholder="Your Email" required>
-          <textarea placeholder="Your Message" rows="5" required></textarea>
-          <button type="submit">Send Message</button>
-        </form>
-      </div>
+  <!-- Contact -->
+  <div id="contact" class="tab">
+    <h1>Contact</h1>
 
+    <div class="card">
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- ✅ SOCIAL LINKS (ONLY HERE) -->
+    <div class="social-links">
+      <h2>Connect with me</h2>
+
+      <a href="https://www.linkedin.com/in/vijaya-lakshmi-prasanna-kamireddi-0a9bb3365/" target="_blank"
+        class="social-btn linkedin">
+        <i class="fab fa-linkedin"></i>
+        <span>LinkedIn</span>
+      </a>
+
+      <a href="https://github.com/prasannakamireddi83-source" target="_blank" class="social-btn github">
+        <i class="fab fa-github"></i>
+        <span>GitHub</span>
+      </a>
     </div>
 
   </div>
-</div>
 
 
-<!-- <footer class="bg-secondary p-3 text-center fixed-bottom">
+  <!-- <footer class="bg-secondary p-3 text-center fixed-bottom">
 <h3> &copy; all rights reserved</h3>
 </footer> -->
 
 
-<script src="script.js"></script>
+  <script src="script.js"></script>
 
 </body>
+
 </html>
